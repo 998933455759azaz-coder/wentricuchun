@@ -22,11 +22,19 @@ logging.basicConfig(
 )
 logger = logging.getLogger("WCEMS_Bot")
 
+def safe_int(val, default=0):
+    if not val:
+        return default
+    try:
+        return int(str(val).strip())
+    except ValueError:
+        return default
+
 # .env dagi barcha o'zgaruvchilarni olish
 BOT_TOKEN = os.getenv("BOT_TOKEN")
-OWNER_ID = int(os.getenv("OWNER_ID", "0"))
-SYSTEM_GROUP_ID = int(os.getenv("SYSTEM_GROUP_ID", "0"))
-ADMIN_CHAT_ID = int(os.getenv("ADMIN_CHAT_ID", "0"))
+OWNER_ID = safe_int(os.getenv("OWNER_ID"), 0)
+SYSTEM_GROUP_ID = safe_int(os.getenv("SYSTEM_GROUP_ID"), 0)
+ADMIN_CHAT_ID = safe_int(os.getenv("ADMIN_CHAT_ID"), 0)
 
 if not BOT_TOKEN:
     logger.error("BOT_TOKEN muhit o'zgaruvchisi (.env) topilmadi!")
