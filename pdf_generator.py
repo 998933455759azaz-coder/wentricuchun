@@ -183,7 +183,7 @@ def generate_weekly_kpi_pdf(residents_list, stats, output_path="kpi_report_weekl
             is_anon = res.get('is_anonymous', 0)
             display_name = "ANONIM REZIDENT" if is_anon == 1 else res.get('full_name', 'Ismsiz')
             display_role = res.get('role', 'Resident')
-            display_id = str(res.get('telegram_id', 'ID yo'q'))
+            display_id = str(res.get('telegram_id', "ID yo'q"))
             
             # Agar anonim bo'lsa, faqat unvon va ID ko'rinishi lozim
             if is_anon == 1:
