@@ -1,0 +1,6 @@
+{
+  "name": "Wentric WCEMS v1.0",
+  "description": "Wentric Corporation Employee Management System (WCEMS) Telegram Bot & Userbot administrative control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
