@@ -412,7 +412,7 @@ async def cmd_about(message: types.Message, command: CommandObject):
             f"🏆 **Unvon:** {badge}\n"
             f"⭐️ **Obro':** {target_resident['rating']} ball\n"
             f"📝 **Bio:** {target_resident['portfolio']}\n"
-            f"🗓️ **Tasdiqlangan sana:** {target_resident['verified_at'][:10] if target_resident['verified_at'] else 'Noma'lum'}"
+            f"🗓️ **Tasdiqlangan sana:** {target_resident['verified_at'][:10] if target_resident['verified_at'] else 'Nomalum'}"
         )
         
         if target_resident["profile_pic"]:
